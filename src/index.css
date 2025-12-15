@@ -1,0 +1,48 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.parent {
+  flex: wrap;
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+.card {
+  border: 1px solid white;
+  border-radius: 20px;
+  background-color: rgb(190, 184, 175);
+  color: #222;
+  width: 20%;
+  padding: 20px;
+  text-align: center;
+}
+.card img {
+  height: 140px;
+  width: 140px;
+  object-fit: cover;
+  border-radius: 50px;
+}
+.card p {
+  margin: 20px 0px;
+}
+.card button {
+  padding: 10px 20px;
+  color: black;
+  border: 1px solid blue;
+  border-radius: 10px;
+  background-color: white;
+}
